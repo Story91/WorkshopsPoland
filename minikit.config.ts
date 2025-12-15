@@ -10,9 +10,9 @@ const ROOT_URL =
  */
 export const minikitConfig = {
   accountAssociation: {
-    header: "",
-    payload: "",
-    signature: "",
+    header: "eyJmaWQiOjM0MDY3OCwidHlwZSI6ImN1c3RvZHkiLCJrZXkiOiIweDk0MGY2Njg5ZDJFNTMxZTI5MkQwOWU0YjZjNmY1RTc1NUE5NDhEMDAifQ",
+    payload: "eyJkb21haW4iOiJ3b3Jrc2hvcHMtcG9sYW5kLnZlcmNlbC5hcHAifQ",
+    signature: "MHgzYWNhNmViYTJjZDczOWNiNWRhNDY0NDBkNTE5Mjk3YjY5YjA0YWNkZTg5NDZkM2I4OTAyOTQ5ZTRkMGYzNDQ0MDBiZDliZjAxNDNkMTFkNjY4YTFjZjJkZWRiM2YwNzMyNTM4OGQ3MTFjMmFmZDZlZjYyNWY1NWZjOTM3ZTE3YTFi",
   },
   baseBuilder: {
     ownerAddress: "",
